@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+}
+.box{
+    margin: 10px;
+    height: 200px;
+    width: 200px;
+    text-align: center;
+    border: 3px solid black;
+    border-radius: 50%;
+    
+}
+.Red{
+    background-color: red;
+}
+.Green{
+    background-color: green;
+}
+.Yellow{
+    background-color: yellow;
+}
+.Purple{
+    background-color: purple;
+}
+.button{
+    background-color: rgb(7, 56, 11);
+    color: rgb(255, 255, 255);
+    border: 1px solid red;
+    transform: scale(1.5);
+    border-radius: 55px;
+}
+.button:hover{
+    transform: scale(1.4);
+}
+/* .box:hover{
+    transform: scale(1.01425);
+} */
+
+.flash{
+    background-color : white;
+}
+.tou{
+    transform: scale(1.03425);}
